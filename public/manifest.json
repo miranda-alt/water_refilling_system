@@ -1,0 +1,38 @@
+{
+  "name": "Water Refilling System",
+  "short_name": "WaterApp",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "736x736",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/icons/screenshot-wide.png",
+      "sizes": "1365x953",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Water Refilling System Dashboard"
+    },
+    {
+      "src": "/icons/screenshot-mobile.png",
+      "sizes": "800x1732",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Water Refilling System Mobile"
+    }
+  ]
+}
